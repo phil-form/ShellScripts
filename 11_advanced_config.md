@@ -58,6 +58,9 @@
 
 [Oh My Zsh](https://ohmyz.sh/) est un framework de configuration pour zsh : il fournit un `.zshrc` structuré, ~300 plugins et ~150 thèmes.
 
+> [!CAUTION]
+> **Poste de travail uniquement — pas sur les serveurs.** Oh My Zsh ralentit le démarrage de chaque shell, ajoute des dépendances hors gestionnaire de paquets et un `.zshrc` cassé peut vous bloquer l'accès à distance. Voir [Avant de commencer](#avant-de-commencer--où-installer-tout-ça-).
+
 ### Prérequis
 
 ```bash
@@ -279,6 +282,9 @@ symbol = " "
 
 [Oh My Bash](https://github.com/ohmybash/oh-my-bash) est l'équivalent d'Oh My Zsh pour ceux qui restent sur bash.
 
+> [!CAUTION]
+> **Poste de travail uniquement — pas sur les serveurs.** Sur un serveur, bash est souvent utilisé par les scripts, les tâches `cron` et les sessions d'administration : un `.bashrc` alourdi ou cassé impacte tout cela. On s'en tient à un `.bashrc` minimal et versionné.
+
 ```bash
 bash -c "$(curl -fsSL https://raw.githubusercontent.com/ohmybash/oh-my-bash/master/tools/install.sh)"
 ```
@@ -305,6 +311,9 @@ source "$OSH/oh-my-bash.sh"
 ## Oh My Tmux
 
 [Oh My Tmux](https://github.com/gpakosz/.tmux) est une configuration tmux prête à l'emploi : barre de statut lisible, support de la souris, raccourcis cohérents. Elle complète le [chapitre 09](09_tmux.md).
+
+> [!CAUTION]
+> **Poste de travail uniquement — pas sur les serveurs.** Sur un serveur, on utilise tmux avec sa configuration par défaut (ou un `.tmux.conf` de quelques lignes, versionné). Oh My Tmux dépend d'un dépôt cloné dans le `$HOME`, de polices et de fonctionnalités du terminal local qui n'ont rien à faire sur une machine de production.
 
 ### Installation
 

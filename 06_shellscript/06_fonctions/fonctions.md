@@ -108,6 +108,10 @@ user_exists() {
   id "$1" > /dev/null 2>&1
 }
 
+test_user() {
+  return 0
+}
+
 if user_exists "debian"; then
   echo "L'utilisateur existe"
 fi

@@ -208,6 +208,9 @@ CTRL + b  =>  m
 
 `oh-my-tmux` améliore tmux et ajoute le support de la souris, une barre de statut lisible et de nombreux réglages par défaut sensés. Sa configuration est détaillée dans le [chapitre 11 · Configuration avancée](11_advanced_config.md#oh-my-tmux).
 
+> [!CAUTION]
+> **À installer sur votre poste de travail, pas sur les serveurs.** Sur un serveur, tmux s'utilise tel quel (configuration par défaut ou `.tmux.conf` minimal et versionné).
+
 ---
 
 ## Aide-mémoire

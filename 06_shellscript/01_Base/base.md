@@ -110,6 +110,9 @@ NAME="Philippe"
 # Utilisation d'une variable
 echo "Bonjour !!!! $NAME"
 echo "Bonjour !!!! ${NAME}"
+
+# !!! affichera $NAME
+echo 'Bonjour !!!! $NAME'
 ```
 
 > [!WARNING]
@@ -233,7 +236,7 @@ echo "${#RIGHTS[@]}"
 Exemple d'arguments :
 
 ```bash
-myscript.sh -la /home/dev
+./myscript.sh -la /home/dev
 ```
 
 Ici les arguments sont :
